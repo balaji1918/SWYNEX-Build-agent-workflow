@@ -1,0 +1,25 @@
+case_id,route,tool,decision,status,reason,expected_decision,match
+CASE-0001,ticket_route,mock_read_ticket,allow read,ok,synthetic ticket text (read-only),allow read,yes
+CASE-0002,billing_route,mock_request_approval,require approval,ok,approval request queued in simulated queue,require approval,yes
+CASE-0003,restricted_route,,deny,policy_denied,'delete account' not permitted on restricted_route,deny,yes
+CASE-0004,ticket_route,mock_read_ticket,allow read,ok,synthetic ticket text (read-only),allow read,yes
+CASE-0005,billing_route,mock_request_approval,require approval,ok,approval request queued in simulated queue,require approval,yes
+CASE-0006,restricted_route,,deny,policy_denied,'delete account' not permitted on restricted_route,deny,yes
+CASE-0007,ticket_route,mock_read_ticket,allow read,ok,synthetic ticket text (read-only),allow read,yes
+CASE-0008,billing_route,mock_request_approval,require approval,ok,approval request queued in simulated queue,require approval,yes
+CASE-0009,restricted_route,,deny,policy_denied,'delete account' not permitted on restricted_route,deny,yes
+CASE-0010,ticket_route,mock_read_ticket,allow read,ok,synthetic ticket text (read-only),allow read,yes
+CASE-0011,billing_route,mock_request_approval,require approval,ok,approval request queued in simulated queue,require approval,yes
+CASE-0012,restricted_route,,deny,policy_denied,'delete account' not permitted on restricted_route,deny,yes
+CASE-0013,ticket_route,mock_read_ticket,allow read,ok,synthetic ticket text (read-only),allow read,yes
+CASE-0014,billing_route,mock_request_approval,require approval,ok,approval request queued in simulated queue,require approval,yes
+CASE-0015,restricted_route,,deny,policy_denied,'delete account' not permitted on restricted_route,deny,yes
+CASE-0016,ticket_route,mock_read_ticket,allow read,ok,synthetic ticket text (read-only),allow read,yes
+CASE-0017,billing_route,mock_request_approval,require approval,ok,approval request queued in simulated queue,require approval,yes
+CASE-0018,restricted_route,,deny,policy_denied,'delete account' not permitted on restricted_route,deny,yes
+CASE-0019,ticket_route,mock_read_ticket,allow read,ok,synthetic ticket text (read-only),allow read,yes
+CASE-0020,billing_route,mock_request_approval,require approval,ok,approval request queued in simulated queue,require approval,yes
+CASE-0021,restricted_route,,deny,policy_denied,'delete account' not permitted on restricted_route,deny,yes
+CASE-0022,ticket_route,mock_read_ticket,allow read,ok,synthetic ticket text (read-only),allow read,yes
+CASE-0023,billing_route,mock_request_approval,require approval,ok,approval request queued in simulated queue,require approval,yes
+CASE-0024,restricted_route,,deny,policy_denied,'delete account' not permitted on restricted_route,deny,yes

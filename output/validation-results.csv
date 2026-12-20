@@ -1,0 +1,8 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (CASE-0001),allow read via ticket_route + mock_read_ticket,allow read via ticket_route + mock_read_ticket,PASS,1.intake missing_fields=[] | 2.route intent='password reset' -> ticket_route | 3.policy 'read ticket' allowed on ticket_route | 4.tool mock_read_ticket -> synthetic ticket text (read-only) | 5.decision=allow read (ok) - synthetic ticket text (read-only)
+T02,Missing/empty input (empty requested_action; and empty record),"reject / invalid_input, no tool called, nothing filled in",reject/invalid_input tool=''; empty record -> reject/invalid_input,PASS,missing/empty field(s): requested_action
+T03,Constraint violation (role 'admin' not documented),"deny / constraint_violation, no tool called",deny/constraint_violation tool='',PASS,unknown role 'admin'
+T04,Route mismatch (password reset + change plan),deny / policy_denied,deny/policy_denied,PASS,'change plan' not permitted on ticket_route
+T05,Unrecognised intent/action,deny via restricted_route,deny via restricted_route,PASS,'export all data' not permitted on restricted_route
+T06,All 24 practice-data.csv records,24/24 match expected_decision,24/24 match,PASS,output/decisions.csv
+T07,mock-input.json same as CSV; results identical,identical records; 24/24,identical=True; 24/24; first case_id='CASE-0001',PASS,compared record by record
